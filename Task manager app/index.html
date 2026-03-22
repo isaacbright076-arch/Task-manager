@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>Task Manager</h1>
+
+  <div class="input-section">
+    <input type="text" id="task-input" placeholder="What do you intend to do..." />
+    <button id="add-btn">Add Task</button>
+  </div>
+
+  <div class="filters">
+    <button onclick="filterTasks('all')">All</button>
+    <button onclick="filterTasks('active')">Active</button>
+    <button onclick="filterTasks('completed')">Completed</button>
+  </div>
+
+  <ul id="task-list"></ul>
+  <p id="empty-msg">Tasks unavailable for now!</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
